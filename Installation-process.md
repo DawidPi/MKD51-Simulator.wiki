@@ -23,8 +23,9 @@ If 7-zip is already installed. Right-click on a downloaded package and select `7
 
  * Once you extracted the package, you will find lots of files and couples of folder in it.
  * From all the file list first choose MKD51_Plugin.dll right-click it and select copy.
- * Change current directory to the install directory of uVision IDE and select BIN folder (usually C:\Keil_v5\BIN)
+ * Change current directory to the install directory of uVision IDE and select BIN folder (usually C:\Keil_v5\BIN)   
  * Right-click anywhere in the folder and select paste.
+
 
  * Go back to the folder with package unzipped.
  * Select all files except MKD51_Plugin.dll
