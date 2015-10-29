@@ -35,4 +35,14 @@ If 7-zip is already installed. Right-click on a downloaded package and select `7
 
 ### Change uVision settings
 
- (As for now refer to the README file)
+ * Lauch uVision
+ * Go to Options for target... icon
+ * Go to Debug bar
+ * On the right side of Dialog DLL with txt DP51.dll there is a text with -p52 change it to `-p52 dMKD51_Plugin`
+
+### Check if installation was successfull
+
+ * Compile any program
+ * Choose Start/Stop Debugging Session (ctrl+F5)
+ * Open Peripherals bar
+ * Option with MKD51-Simulator plugin should appear
