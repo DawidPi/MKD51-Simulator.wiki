@@ -36,6 +36,7 @@ If 7-zip is already installed. Right-click on a downloaded package and select `7
 ### Change uVision settings
 
  [Step1](ftp://51.254.209.82/SImulator-HowTo.png)
+
  [Step2](ftp://51.254.209.82/Simulator-HowTo2.png)
 
  * Lauch uVision
